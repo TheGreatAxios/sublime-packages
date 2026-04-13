@@ -1,0 +1,466 @@
+{
+    "name": "Monokai Dark",
+    "author": "Sublime Packages",
+    "variables": {
+        "bg": "#0d0d0d",
+        "bg_highlight": "#1a1a1a",
+        "bg_selection": "#3d3d3d",
+        "bg_line_highlight": "#141414",
+        "fg": "#f8f8f2",
+        "fg_dim": "#75715e",
+        "comment": "#75715e",
+        "red": "#f92672",
+        "orange": "#fd971f",
+        "yellow": "#e6db74",
+        "green": "#a6e22e",
+        "cyan": "#66d9ef",
+        "blue": "#66d9ef",
+        "purple": "#ae81ff",
+        "white": "#f8f8f2",
+        "black": "#0d0d0d"
+    },
+    "globals": {
+        "background": "var(bg)",
+        "foreground": "var(fg)",
+        "caret": "var(orange)",
+        "line_highlight": "var(bg_line_highlight)",
+        "selection": "var(bg_selection)",
+        "selection_border": "var(bg_selection)",
+        "selection_foreground": "var(fg)",
+        "inactive_selection": "var(bg_highlight)",
+        "inactive_selection_foreground": "var(fg_dim)",
+        "misspelling": "var(red)",
+        "shadow": "var(black)",
+        "active_guide": "#636366",
+        "stack_guide": "#3d3d3d",
+        "highlight": "var(yellow)",
+        "find_highlight": "var(yellow)",
+        "find_highlight_foreground": "var(bg)",
+        "brackets_options": "underline",
+        "brackets_foreground": "var(fg_dim)",
+        "bracket_contents_options": "underline",
+        "bracket_contents_foreground": "var(fg_dim)",
+        "tags_options": "stippled_underline"
+    },
+    "rules": [
+        {
+            "name": "Comment",
+            "scope": "comment",
+            "foreground": "var(comment)",
+            "font_style": "italic"
+        },
+        {
+            "name": "String",
+            "scope": "string",
+            "foreground": "var(yellow)"
+        },
+        {
+            "name": "Number",
+            "scope": "constant.numeric",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Built-in constant",
+            "scope": "constant.language",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "User-defined constant",
+            "scope": "constant.character, constant.other",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Variable",
+            "scope": "variable",
+            "foreground": "var(fg)"
+        },
+        {
+            "name": "Keyword",
+            "scope": "keyword",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Storage",
+            "scope": "storage",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Storage type",
+            "scope": "storage.type",
+            "foreground": "var(cyan)",
+            "font_style": "italic"
+        },
+        {
+            "name": "Class name",
+            "scope": "entity.name.class",
+            "foreground": "var(green)",
+            "font_style": "underline"
+        },
+        {
+            "name": "Inherited class",
+            "scope": "entity.other.inherited-class",
+            "foreground": "var(green)",
+            "font_style": "italic underline"
+        },
+        {
+            "name": "Function name",
+            "scope": "entity.name.function",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "Function argument",
+            "scope": "variable.parameter",
+            "foreground": "var(orange)",
+            "font_style": "italic"
+        },
+        {
+            "name": "Tag name",
+            "scope": "entity.name.tag",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Tag attribute",
+            "scope": "entity.other.attribute-name",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "Library function",
+            "scope": "support.function",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "Library constant",
+            "scope": "support.constant",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "Library class/type",
+            "scope": "support.type, support.class",
+            "foreground": "var(cyan)",
+            "font_style": "italic"
+        },
+        {
+            "name": "Library variable",
+            "scope": "support.other.variable",
+            "foreground": "var(fg)"
+        },
+        {
+            "name": "Invalid",
+            "scope": "invalid",
+            "foreground": "var(bg)",
+            "background": "var(red)"
+        },
+        {
+            "name": "Invalid deprecated",
+            "scope": "invalid.deprecated",
+            "foreground": "var(bg)",
+            "background": "var(purple)"
+        },
+        {
+            "name": "JSON String",
+            "scope": "meta.structure.dictionary.json string.quoted.double.json",
+            "foreground": "var(yellow)"
+        },
+        {
+            "name": "diff.deleted",
+            "scope": "markup.deleted",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "diff.inserted",
+            "scope": "markup.inserted",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "diff.changed",
+            "scope": "markup.changed",
+            "foreground": "var(yellow)"
+        },
+        {
+            "scope": "constant.numeric.line-number.find-in-files - match",
+            "foreground": "var(purple)"
+        },
+        {
+            "scope": "entity.name.filename.find-in-files",
+            "foreground": "var(yellow)"
+        },
+        {
+            "name": "Markup Quote",
+            "scope": "markup.quote",
+            "foreground": "var(yellow)"
+        },
+        {
+            "name": "Markup Raw",
+            "scope": "markup.raw",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Markdown - Headings",
+            "scope": "markup.heading",
+            "foreground": "var(green)",
+            "font_style": "bold"
+        },
+        {
+            "name": "Markdown - Bold",
+            "scope": "markup.bold",
+            "foreground": "var(orange)",
+            "font_style": "bold"
+        },
+        {
+            "name": "Markdown - Italic",
+            "scope": "markup.italic",
+            "foreground": "var(orange)",
+            "font_style": "italic"
+        },
+        {
+            "name": "Markdown - Link Text",
+            "scope": "string.other.link",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Markdown - Link Url",
+            "scope": "markup.underline.link",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Markdown - Lists",
+            "scope": "markup.list",
+            "foreground": "var(fg)"
+        },
+        {
+            "name": "Markdown - Separator",
+            "scope": "meta.separator",
+            "foreground": "var(comment)"
+        },
+        {
+            "name": "Shell - Command",
+            "scope": "keyword.control.shell",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Shell - Variable",
+            "scope": "variable.other.normal.shell",
+            "foreground": "var(fg)"
+        },
+        {
+            "name": "Shell - Special Variable",
+            "scope": "variable.language.special.shell",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Shell - String",
+            "scope": "string.quoted.single.shell, string.quoted.double.shell",
+            "foreground": "var(yellow)"
+        },
+        {
+            "name": "CSS - Property",
+            "scope": "support.type.property-name.css",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "CSS - Value",
+            "scope": "support.constant.property-value.css",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "CSS - ID Selector",
+            "scope": "entity.other.attribute-name.id.css",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "CSS - Class Selector",
+            "scope": "entity.other.attribute-name.class.css",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "CSS - Tag Selector",
+            "scope": "entity.name.tag.css",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "JavaScript - This",
+            "scope": "variable.language.this.js",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "JavaScript - Super",
+            "scope": "variable.language.super.js",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "JavaScript - Constructor",
+            "scope": "entity.name.function.constructor.js",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "RegExp String",
+            "scope": "string.regexp",
+            "foreground": "var(yellow)"
+        },
+        {
+            "name": "RegExp Keyword",
+            "scope": "keyword.other.perl.regexp",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "HTML - DOCTYPE",
+            "scope": "entity.name.tag.doctype.html",
+            "foreground": "var(comment)"
+        },
+        {
+            "name": "HTML - Tag",
+            "scope": "entity.name.tag.html",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "HTML - Attribute",
+            "scope": "entity.other.attribute-name.html",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "Python - Decorator",
+            "scope": "entity.name.function.decorator.python",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "Python - Self",
+            "scope": "variable.language.special.self.python",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Python - Function Definition",
+            "scope": "storage.type.function.python",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "Python - Class Definition",
+            "scope": "storage.type.class.python",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "Python - Magic Method",
+            "scope": "support.function.magic.python",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "Python - Format String",
+            "scope": "constant.character.format.placeholder.other.python",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Go - Type Declaration",
+            "scope": "storage.type.go",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "Go - Function",
+            "scope": "keyword.function.go",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Go - Package",
+            "scope": "keyword.package.go",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Go - Import",
+            "scope": "keyword.import.go",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "Rust - Lifetime",
+            "scope": "storage.modifier.lifetime.rust",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Rust - Macro",
+            "scope": "support.macro.rust",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "Rust - Attribute",
+            "scope": "meta.attribute.rust",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "TypeScript - Interface",
+            "scope": "entity.name.type.interface.ts",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "TypeScript - Type Alias",
+            "scope": "entity.name.type.alias.ts",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "TypeScript - Enum",
+            "scope": "entity.name.type.enum.ts",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "TypeScript - Namespace",
+            "scope": "entity.name.type.module.ts",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "YAML - Key",
+            "scope": "entity.name.tag.yaml",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "YAML - Anchor",
+            "scope": "variable.other.alias.yaml",
+            "foreground": "var(orange)"
+        },
+        {
+            "name": "Dockerfile - Instruction",
+            "scope": "keyword.other.special-method.dockerfile",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "SQL - Keyword",
+            "scope": "keyword.other.sql",
+            "foreground": "var(red)"
+        },
+        {
+            "name": "SQL - Function",
+            "scope": "support.function.sql",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "SQL - Type",
+            "scope": "storage.type.sql",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Git - Commit Hash",
+            "scope": "constant.other.git.commit",
+            "foreground": "var(purple)"
+        },
+        {
+            "name": "Git - Head",
+            "scope": "constant.other.git.head",
+            "foreground": "var(orange)"
+        },
+        {
+            "name": "Git - Branch",
+            "scope": "storage.modifier.git.branch",
+            "foreground": "var(green)"
+        },
+        {
+            "name": "Diff - Header",
+            "scope": "meta.diff.header",
+            "foreground": "var(cyan)"
+        },
+        {
+            "name": "Diff - Index",
+            "scope": "meta.diff.index",
+            "foreground": "var(fg_dim)"
+        },
+        {
+            "name": "Diff - Range Info",
+            "scope": "meta.diff.range.unified",
+            "foreground": "var(fg_dim)"
+        }
+    ]
+}

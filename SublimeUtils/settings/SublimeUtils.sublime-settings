@@ -1,0 +1,4 @@
+{
+  "//": "Shared utilities settings - override debug in Preferences.sublime-settings",
+  "debug": false
+}

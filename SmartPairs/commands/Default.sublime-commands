@@ -1,0 +1,17 @@
+[
+  {
+    "caption": "SmartPairs: Toggle",
+    "command": "toggle_setting",
+    "args": {
+      "setting": "enabled",
+      "package": "SmartPairs"
+    }
+  },
+  {
+    "caption": "SmartPairs: Settings",
+    "command": "open_file",
+    "args": {
+      "file": "${packages}/SmartPairs/settings/SmartPairs.sublime-settings"
+    }
+  }
+]

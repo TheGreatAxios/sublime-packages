@@ -1,0 +1,16 @@
+%YAML 1.2
+---
+name: Python (FileIcons)
+hidden: true
+scope: source.python.fileicons
+
+file_extensions:
+  - py
+  - pyw
+  - pyi
+
+contexts:
+  main:
+    - include: scope:source.python
+
+icon: file_type_python

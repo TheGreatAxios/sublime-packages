@@ -1,0 +1,8 @@
+{
+  "shell": "",
+  "shell_args": ["-i"],
+  "env": {},
+  "history_size": 100,
+  "scrollback_lines": 1000,
+  "clear_on_new_session": true
+}

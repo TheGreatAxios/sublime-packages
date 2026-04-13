@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "enabled_pairs": ["()", "[]", "{}", "\"\"", "''", "``"],
+  "skip_when_typing_closing": true,
+  "wrap_selection": true,
+  "auto_indent_braces": true,
+  "language_rules": {
+    "python": {
+      "triple_quotes": true
+    },
+    "html": {
+      "tag_completion": true
+    }
+  }
+}

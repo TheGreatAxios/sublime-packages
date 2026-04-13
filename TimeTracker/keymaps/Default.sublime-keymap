@@ -1,0 +1,6 @@
+[
+  {
+    "keys": ["ctrl+shift+t", "cmd+shift+t"],
+    "command": "time_tracker_today_summary"
+  }
+]

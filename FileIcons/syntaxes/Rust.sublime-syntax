@@ -1,0 +1,14 @@
+%YAML 1.2
+---
+name: Rust (FileIcons)
+hidden: true
+scope: source.rust.fileicons
+
+file_extensions:
+  - rs
+
+contexts:
+  main:
+    - include: scope:source.rust
+
+icon: file_type_rust

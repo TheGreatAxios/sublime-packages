@@ -1,0 +1,14 @@
+%YAML 1.2
+---
+name: Java (FileIcons)
+hidden: true
+scope: source.java.fileicons
+
+file_extensions:
+  - java
+
+contexts:
+  main:
+    - include: scope:source.java
+
+icon: file_type_java

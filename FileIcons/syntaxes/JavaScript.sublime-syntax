@@ -1,0 +1,16 @@
+%YAML 1.2
+---
+name: JavaScript (FileIcons)
+hidden: true
+scope: source.js.fileicons
+
+file_extensions:
+  - js
+  - mjs
+  - cjs
+
+contexts:
+  main:
+    - include: scope:source.js
+
+icon: file_type_js

@@ -1,0 +1,25 @@
+[
+    // File icon rules for Dark theme
+    {
+        "class": "icon_file_type",
+        "layer0.tint": [200, 200, 200],
+        "layer0.opacity": 0.8,
+        "content_margin": [8, 8]
+    },
+    {
+        "class": "icon_file_type",
+        "parents": [{"class": "tree_row", "attributes": ["hover"]}],
+        "layer0.opacity": 0.6
+    },
+    {
+        "class": "icon_file_type",
+        "parents": [{"class": "tree_row", "attributes": ["selected"]}],
+        "layer0.opacity": 1.0
+    },
+    {
+        "class": "icon_folder",
+        "layer0.tint": [200, 200, 200],
+        "layer0.opacity": 0.7,
+        "content_margin": [8, 8]
+    }
+]

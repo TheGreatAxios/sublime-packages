@@ -1,0 +1,14 @@
+%YAML 1.2
+---
+name: JSON (FileIcons)
+hidden: true
+scope: source.json.fileicons
+
+file_extensions:
+  - json
+
+contexts:
+  main:
+    - include: scope:source.json
+
+icon: file_type_json

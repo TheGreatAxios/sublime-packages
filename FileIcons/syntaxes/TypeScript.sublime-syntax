@@ -1,0 +1,16 @@
+%YAML 1.2
+---
+name: TypeScript (FileIcons)
+hidden: true
+scope: source.ts.fileicons
+
+file_extensions:
+  - ts
+  - mts
+  - cts
+
+contexts:
+  main:
+    - include: scope:source.ts
+
+icon: file_type_ts

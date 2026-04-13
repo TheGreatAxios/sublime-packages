@@ -1,0 +1,77 @@
+[
+  {
+    "caption": "DevUtils: Format JSON",
+    "command": "dev_utils_format_json"
+  },
+  {
+    "caption": "DevUtils: Minify JSON",
+    "command": "dev_utils_minify_json"
+  },
+  {
+    "caption": "DevUtils: Validate JSON",
+    "command": "dev_utils_validate_json"
+  },
+  {
+    "caption": "DevUtils: Base64 Encode",
+    "command": "dev_utils_base64_encode"
+  },
+  {
+    "caption": "DevUtils: Base64 Decode",
+    "command": "dev_utils_base64_decode"
+  },
+  {
+    "caption": "DevUtils: URL Encode",
+    "command": "dev_utils_url_encode"
+  },
+  {
+    "caption": "DevUtils: URL Decode",
+    "command": "dev_utils_url_decode"
+  },
+  {
+    "caption": "DevUtils: Hash (MD5)",
+    "command": "dev_utils_hash_md5"
+  },
+  {
+    "caption": "DevUtils: Hash (SHA256)",
+    "command": "dev_utils_hash_sha256"
+  },
+  {
+    "caption": "DevUtils: Generate UUID v4",
+    "command": "dev_utils_generate_uuid"
+  },
+  {
+    "caption": "DevUtils: Generate ULID",
+    "command": "dev_utils_generate_ulid"
+  },
+  {
+    "caption": "DevUtils: Generate Password",
+    "command": "dev_utils_generate_password"
+  },
+  {
+    "caption": "DevUtils: Unix Timestamp",
+    "command": "dev_utils_unix_timestamp"
+  },
+  {
+    "caption": "DevUtils: Timestamp to Date",
+    "command": "dev_utils_timestamp_to_date"
+  },
+  {
+    "caption": "DevUtils: Date to Timestamp",
+    "command": "dev_utils_date_to_timestamp"
+  },
+  {
+    "caption": "DevUtils: Decode JWT",
+    "command": "dev_utils_decode_jwt"
+  },
+  {
+    "caption": "DevUtils: Diff Selections",
+    "command": "dev_utils_diff_selections"
+  },
+  {
+    "caption": "DevUtils: Settings",
+    "command": "open_file",
+    "args": {
+      "file": "${packages}/DevUtils/settings/DevUtils.sublime-settings"
+    }
+  }
+]

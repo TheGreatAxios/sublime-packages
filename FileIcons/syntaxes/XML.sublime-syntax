@@ -1,0 +1,14 @@
+%YAML 1.2
+---
+name: XML (FileIcons)
+hidden: true
+scope: text.xml.fileicons
+
+file_extensions:
+  - xml
+
+contexts:
+  main:
+    - include: scope:text.xml
+
+icon: file_type_xml

@@ -1,0 +1,30 @@
+[
+  {
+    "caption": "CodeLinter: Lint This File",
+    "command": "code_linter_lint_this_file"
+  },
+  {
+    "caption": "CodeLinter: Lint All Open Files",
+    "command": "code_linter_lint_all_open_files"
+  },
+  {
+    "caption": "CodeLinter: Clear Highlights",
+    "command": "code_linter_clear_highlights"
+  },
+  {
+    "caption": "CodeLinter: Show All Errors",
+    "command": "code_linter_show_all_errors"
+  },
+  {
+    "caption": "CodeLinter: Next Error",
+    "command": "code_linter_next_error"
+  },
+  {
+    "caption": "CodeLinter: Previous Error",
+    "command": "code_linter_previous_error"
+  },
+  {
+    "caption": "CodeLinter: Settings",
+    "command": "code_linter_settings"
+  }
+]

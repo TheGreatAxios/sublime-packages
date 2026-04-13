@@ -1,0 +1,44 @@
+{
+    "bracket_styles": {
+        "default": {
+            "icon": "dot",
+            "color": "#f8f8f2",
+            "style": "outline"
+        },
+        "unmatched": {
+            "icon": "question",
+            "color": "#f92672",
+            "style": "outline"
+        },
+        "curly": {
+            "icon": "curly_bracket",
+            "color": "#f92672",
+            "style": "outline"
+        },
+        "round": {
+            "icon": "round_bracket",
+            "color": "#66d9ef",
+            "style": "outline"
+        },
+        "square": {
+            "icon": "square_bracket",
+            "color": "#a6e22e",
+            "style": "outline"
+        },
+        "angle": {
+            "icon": "angle_bracket",
+            "color": "#fd971f",
+            "style": "outline"
+        },
+        "tag": {
+            "icon": "tag",
+            "color": "#f92672",
+            "style": "outline"
+        },
+        "c_define": {
+            "icon": "hash",
+            "color": "#75715e",
+            "style": "outline"
+        }
+    }
+}

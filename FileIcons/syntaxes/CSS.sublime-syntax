@@ -1,0 +1,14 @@
+%YAML 1.2
+---
+name: CSS (FileIcons)
+hidden: true
+scope: source.css.fileicons
+
+file_extensions:
+  - css
+
+contexts:
+  main:
+    - include: scope:source.css
+
+icon: file_type_css

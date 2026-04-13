@@ -1,0 +1,5 @@
+{
+  "password_length": 16,
+  "password_symbols": true,
+  "timestamp_milliseconds": false
+}

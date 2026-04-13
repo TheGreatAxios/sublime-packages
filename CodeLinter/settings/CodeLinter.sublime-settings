@@ -1,0 +1,37 @@
+{
+  "lint_on_save": true,
+  "lint_on_type": true,
+  "lint_delay_ms": 500,
+  "show_gutter_icons": true,
+  "show_status_bar": true,
+  "auto_fix_on_save": false,
+  "python": {
+    "enabled": true,
+    "linters": ["PythonRuffLinter", "PythonMypyLinter"],
+    "ruff_args": [],
+    "mypy_args": ["--ignore-missing-imports"]
+  },
+  "typescript": {
+    "enabled": true,
+    "linters": ["TypeScriptESLintLinter"],
+    "eslint_args": []
+  },
+  "javascript": {
+    "enabled": true,
+    "linters": ["TypeScriptESLintLinter"],
+    "eslint_args": []
+  },
+  "solidity": {
+    "enabled": true,
+    "linters": ["SoliditySolhintLinter"],
+    "solhint_args": []
+  },
+  "rust": {
+    "enabled": true,
+    "linters": ["RustClippyLinter"]
+  },
+  "go": {
+    "enabled": true,
+    "linters": ["GoVetLinter"]
+  }
+}

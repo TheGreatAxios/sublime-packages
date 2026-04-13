@@ -1,0 +1,7 @@
+{
+  "show_blame_inline": true,
+  "confirm_discard": true,
+  "confirm_amend": true,
+  "default_commit_message": "",
+  "stash_list_format": "{index}: {message}"
+}

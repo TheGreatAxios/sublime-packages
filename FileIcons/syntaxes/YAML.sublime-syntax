@@ -1,0 +1,15 @@
+%YAML 1.2
+---
+name: YAML (FileIcons)
+hidden: true
+scope: source.yaml.fileicons
+
+file_extensions:
+  - yaml
+  - yml
+
+contexts:
+  main:
+    - include: scope:source.yaml
+
+icon: file_type_yaml

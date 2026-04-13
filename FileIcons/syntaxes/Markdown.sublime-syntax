@@ -1,0 +1,15 @@
+%YAML 1.2
+---
+name: Markdown (FileIcons)
+hidden: true
+scope: text.html.markdown.fileicons
+
+file_extensions:
+  - md
+  - markdown
+
+contexts:
+  main:
+    - include: scope:text.html.markdown
+
+icon: file_type_md

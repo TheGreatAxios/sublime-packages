@@ -1,0 +1,15 @@
+%YAML 1.2
+---
+name: HTML (FileIcons)
+hidden: true
+scope: text.html.fileicons
+
+file_extensions:
+  - html
+  - htm
+
+contexts:
+  main:
+    - include: scope:text.html
+
+icon: file_type_html

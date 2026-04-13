@@ -1,0 +1,16 @@
+%YAML 1.2
+---
+name: Shell (FileIcons)
+hidden: true
+scope: source.shell.fileicons
+
+file_extensions:
+  - sh
+  - bash
+  - zsh
+
+contexts:
+  main:
+    - include: scope:source.shell
+
+icon: file_type_bash

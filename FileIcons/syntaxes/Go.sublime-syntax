@@ -1,0 +1,14 @@
+%YAML 1.2
+---
+name: Go (FileIcons)
+hidden: true
+scope: source.go.fileicons
+
+file_extensions:
+  - go
+
+contexts:
+  main:
+    - include: scope:source.go
+
+icon: file_type_go

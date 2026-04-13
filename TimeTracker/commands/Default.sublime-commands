@@ -1,0 +1,26 @@
+[
+  {
+    "caption": "TimeTracker: Open Dashboard",
+    "command": "time_tracker_open_dashboard"
+  },
+  {
+    "caption": "TimeTracker: Today Summary",
+    "command": "time_tracker_today_summary"
+  },
+  {
+    "caption": "TimeTracker: This Week",
+    "command": "time_tracker_this_week"
+  },
+  {
+    "caption": "TimeTracker: Export Data",
+    "command": "time_tracker_export_data"
+  },
+  {
+    "caption": "TimeTracker: Reset Data",
+    "command": "time_tracker_reset_data"
+  },
+  {
+    "caption": "TimeTracker: Settings",
+    "command": "time_tracker_settings"
+  }
+]

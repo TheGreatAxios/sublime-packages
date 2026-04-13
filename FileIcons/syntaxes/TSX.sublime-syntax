@@ -1,0 +1,14 @@
+%YAML 1.2
+---
+name: TSX (FileIcons)
+hidden: true
+scope: source.tsx.fileicons
+
+file_extensions:
+  - tsx
+
+contexts:
+  main:
+    - include: scope:source.tsx
+
+icon: file_type_tsx

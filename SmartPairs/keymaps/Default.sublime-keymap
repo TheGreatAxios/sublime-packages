@@ -1,0 +1,13 @@
+[
+  {
+    "keys": ["backspace"],
+    "command": "smart_pairs_backspace",
+    "context": [
+      {
+        "key": "setting.smart_pairs_enabled",
+        "operator": "equal",
+        "operand": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+    // monokai-dark file-icons Theme Override
+    // Orange folder tints + explicit folder textures
+    {
+        "class": "icon_folder",
+        "layer0.texture": "file-icons/theme/file_type_folder.png",
+        "layer0.tint": [253, 151, 31],
+        "layer0.opacity": 1.0,
+        "content_margin": [8, 8]
+    },
+    {
+        "class": "icon_folder",
+        "attributes": ["expanded"],
+        "layer0.texture": "file-icons/theme/file_type_folder_open.png",
+        "layer0.tint": [255, 180, 80]
+    },
+    {
+        "class": "icon_folder",
+        "parents": [{"class": "tree_row", "attributes": ["hover"]}],
+        "layer0.tint": [255, 200, 100]
+    },
+    {
+        "class": "icon_folder",
+        "parents": [{"class": "tree_row", "attributes": ["selected"]}],
+        "layer0.tint": [255, 220, 120]
+    },
+    {
+        "class": "icon_folder_loading",
+        "layer0.texture": "file-icons/theme/file_type_folder_open.png",
+        "layer0.tint": [253, 151, 31],
+        "content_margin": [8, 8]
+    },
+    // File icons - show natural colors (no tint)
+    {
+        "class": "icon_file_type",
+        "content_margin": [8, 8]
+    }
+]

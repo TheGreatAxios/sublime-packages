@@ -1,0 +1,9 @@
+[
+    {
+        "caption": "file-icons: Open README",
+        "command": "open_file",
+        "args": {
+            "file": "${packages}/file-icons/README.md"
+        }
+    }
+]

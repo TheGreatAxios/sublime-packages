@@ -1,0 +1,262 @@
+%YAML 1.2
+---
+name: MDX (FileIcons)
+hidden: true
+scope: text.html.markdown.mdx.fileicons
+version: 2
+
+file_extensions:
+  - mdx
+
+extends: Packages/Markdown/Markdown.sublime-syntax
+
+variables:
+  jsx_component_name: '[A-Z][a-zA-Z0-9]*|[a-z][a-zA-Z0-9]*\.[a-zA-Z0-9.]*'
+  jsx_html_tag: '[a-z][a-z0-9]*'
+
+contexts:
+  # prototype gets included in ALL contexts automatically
+  prototype:
+    - meta_prepend: true
+    # Handle style={{...}} CSS-in-JS
+    - match: '(style)(=)(\{\{)'
+      captures:
+        1: entity.other.attribute-name.mdx
+        2: punctuation.separator.key-value.mdx
+        3: punctuation.section.braces.begin.mdx
+      push: jsx-style-object
+    # Handle JSX tags
+    - include: jsx-tags
+    # Handle import/export statements
+    - match: '\bimport\b'
+      scope: keyword.control.import.js.mdx
+      push: js-import-statement
+    - match: '\bexport\b'
+      scope: keyword.control.export.js.mdx
+      push: js-export-statement
+
+  jsx-style-object:
+    - meta_scope: source.css.embedded.mdx
+    # CSS property name followed by colon
+    - match: '([a-zA-Z][a-zA-Z0-9]*)\s*(:)'
+      captures:
+        1: support.type.property-name.css.mdx
+        2: punctuation.separator.key-value.css.mdx
+    # String values
+    - match: '"'
+      scope: punctuation.definition.string.begin.mdx
+      push: css-string-double
+    - match: "'"
+      scope: punctuation.definition.string.begin.mdx
+      push: css-string-single
+    # Numbers with units
+    - match: '\d+(?:\.\d+)?(?:px|rem|em|%|vh|vw)?\b'
+      scope: constant.numeric.css.mdx
+    # CSS functions
+    - match: '(linear-gradient|radial-gradient|rgba?|calc)(\()'
+      captures:
+        1: support.function.css.mdx
+        2: punctuation.section.parens.begin.mdx
+    # Hex colors
+    - match: '#[a-fA-F0-9]{3,8}\b'
+      scope: constant.other.color.rgb-value.css.mdx
+    # Closing braces
+    - match: '\}\}'
+      scope: punctuation.section.braces.end.mdx
+      pop: true
+    # Single brace
+    - match: '\}'
+      scope: punctuation.section.braces.end.mdx
+    # Comma
+    - match: ','
+      scope: punctuation.separator.comma.mdx
+    # Other CSS values
+    - match: '[a-zA-Z][a-zA-Z0-9-]*'
+      scope: support.constant.property-value.css.mdx
+    # Consume whitespace
+    - match: '\s+'
+
+  css-string-double:
+    - meta_scope: string.quoted.double.css.mdx
+    - match: '"'
+      scope: punctuation.definition.string.end.mdx
+      pop: true
+
+  css-string-single:
+    - meta_scope: string.quoted.single.css.mdx
+    - match: "'"
+      scope: punctuation.definition.string.end.mdx
+      pop: true
+
+  # Import statement handling
+  js-import-statement:
+    - meta_scope: meta.import.js.mdx
+    # Import * as X
+    - match: '(\*)(\s+)(as)(\s+)([a-zA-Z_$][\w$]*)'
+      captures:
+        1: variable.language.import-all.js.mdx
+        3: keyword.control.import.js.mdx
+        5: entity.name.type.module.js.mdx
+    # Named imports opening brace
+    - match: '\{'
+      scope: punctuation.section.braces.begin.js.mdx
+      push: js-import-named
+    # Default import name
+    - match: '[a-zA-Z_$][\w$]*'
+      scope: entity.name.type.module.js.mdx
+    # from keyword
+    - match: '\bfrom\b'
+      scope: keyword.control.import.js.mdx
+    # Module path string
+    - match: "'"
+      scope: punctuation.definition.string.begin.js.mdx
+      push: import-path-single
+    - match: '"'
+      scope: punctuation.definition.string.begin.js.mdx
+      push: import-path-double
+    # End statement
+    - match: '$|(?=\n)'
+      pop: true
+
+  js-import-named:
+    - match: '\}'
+      scope: punctuation.section.braces.end.js.mdx
+      pop: true
+    - match: '([a-zA-Z_$][\w$]*)(\s+)(as)(\s+)([a-zA-Z_$][\w$]*)'
+      captures:
+        1: variable.other.readwrite.js.mdx
+        3: keyword.control.import.js.mdx
+        5: variable.other.readwrite.js.mdx
+    - match: '[a-zA-Z_$][\w$]*'
+      scope: variable.other.readwrite.js.mdx
+    - match: ','
+      scope: punctuation.separator.comma.js.mdx
+
+  import-path-single:
+    - meta_scope: string.quoted.single.js.mdx
+    - match: "'"
+      scope: punctuation.definition.string.end.js.mdx
+      pop: true
+
+  import-path-double:
+    - meta_scope: string.quoted.double.js.mdx
+    - match: '"'
+      scope: punctuation.definition.string.end.js.mdx
+      pop: true
+
+  # Export statement handling
+  js-export-statement:
+    - meta_scope: meta.export.js.mdx
+    - match: '\bdefault\b'
+      scope: keyword.control.default.js.mdx
+    - match: '\{'
+      scope: punctuation.section.braces.begin.js.mdx
+      push: js-export-named
+    - match: '[a-zA-Z_$][\w$]*'
+      scope: variable.other.readwrite.js.mdx
+    - match: '$|(?=\n)'
+      pop: true
+
+  js-export-named:
+    - match: '\}'
+      scope: punctuation.section.braces.end.js.mdx
+      pop: true
+    - match: '[a-zA-Z_$][\w$]*'
+      scope: variable.other.readwrite.js.mdx
+    - match: ','
+      scope: punctuation.separator.comma.js.mdx
+
+  # JSX tags
+  jsx-tags:
+    - include: jsx-component-tags
+    - include: jsx-html-tags
+
+  jsx-component-tags:
+    - match: '(<)({{jsx_component_name}})(?=[\s/>])'
+      captures:
+        1: punctuation.definition.tag.begin.mdx
+        2: entity.name.tag.component.mdx
+      push: jsx-component-tag-body
+
+  jsx-component-tag-body:
+    - meta_scope: meta.tag.component.mdx
+    - include: jsx-tag-attributes
+    - match: '/>'
+      scope: punctuation.definition.tag.end.mdx
+      pop: true
+    - match: '>'
+      scope: punctuation.definition.tag.end.mdx
+      set: jsx-component-content
+
+  jsx-component-content:
+    - match: '(</)({{jsx_component_name}})(>)'
+      captures:
+        1: punctuation.definition.tag.begin.mdx
+        2: entity.name.tag.component.mdx
+        3: punctuation.definition.tag.end.mdx
+      pop: true
+    - include: prototype
+
+  jsx-html-tags:
+    - match: '(<)({{jsx_html_tag}})(?=[\s/>])'
+      captures:
+        1: punctuation.definition.tag.begin.mdx
+        2: entity.name.tag.html.mdx
+      push: jsx-html-tag-body
+
+  jsx-html-tag-body:
+    - meta_scope: meta.tag.html.mdx
+    - include: jsx-tag-attributes
+    - match: '/>'
+      scope: punctuation.definition.tag.end.mdx
+      pop: true
+    - match: '>'
+      scope: punctuation.definition.tag.end.mdx
+      set: jsx-html-content
+
+  jsx-html-content:
+    - match: '(</)({{jsx_html_tag}})(>)'
+      captures:
+        1: punctuation.definition.tag.begin.mdx
+        2: entity.name.tag.html.mdx
+        3: punctuation.definition.tag.end.mdx
+      pop: true
+    - include: prototype
+
+  jsx-tag-attributes:
+    - match: '\s+[a-zA-Z][a-zA-Z0-9]*'
+      scope: entity.other.attribute-name.mdx
+    - match: '='
+      scope: punctuation.separator.key-value.mdx
+      push: jsx-attribute-value
+
+  jsx-attribute-value:
+    - match: '"'
+      scope: punctuation.definition.string.begin.mdx
+      push: jsx-string-double
+    - match: "'"
+      scope: punctuation.definition.string.begin.mdx
+      push: jsx-string-single
+    - match: '\{'
+      scope: punctuation.section.embedded.begin.mdx
+      embed: scope:source.js
+      embed_scope: source.js.embedded.mdx
+      escape: '\}'
+      escape_captures:
+        0: punctuation.section.embedded.end.mdx
+    - match: '(?=[\s/>])'
+      pop: true
+
+  jsx-string-double:
+    - meta_scope: string.quoted.double.mdx
+    - match: '"'
+      scope: punctuation.definition.string.end.mdx
+      pop: true
+
+  jsx-string-single:
+    - meta_scope: string.quoted.single.mdx
+    - match: "'"
+      scope: punctuation.definition.string.end.mdx
+      pop: true
+
+icon: file_type_react
